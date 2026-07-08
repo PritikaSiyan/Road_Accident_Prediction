@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🚦 Traffic Accident Risk Prediction System
 
 An AI-powered machine learning application that predicts the **risk level of a traffic accident** based on weather, road, traffic, and environmental conditions.
@@ -253,5 +252,3 @@ Machine Learning Project
 
 This project is developed for educational purposes.
 =======
-# Road_Accident_Prediction
->>>>>>> 378c4c6c332b63c06f804aa4ea971a33aa862a55
